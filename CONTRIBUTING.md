@@ -2,6 +2,10 @@
 
 Thanks for helping improve Invisibles. This project stays intentionally small: one engine (`core.js`), a static web page, and a minimal MV3 side panel.
 
+## Where to start
+
+Issues labeled [`good first issue`](https://github.com/cig13zs/invisibles/labels/good%20first%20issue) are small and don't need you to know the whole engine. Comment on one before you start so two people don't do the same work.
+
 ## Before you open a PR
 
 1. Run the full check suite locally (see [README.md](README.md#development)).
