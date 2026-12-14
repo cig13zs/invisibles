@@ -1,6 +1,6 @@
 # Chrome Web Store listing
 
-Do not publish from this repository. Paste the fields below into the dashboard when you choose to ship 2.0.0.
+Do not publish from this repository. 2.0.0 went live on the store on November 21, 2026, but the full description there is still the 1.x text, which says `sidePanel` is the only permission. 2.0.0 also requests `storage`. Paste [`store-assets/listing.txt`](store-assets/listing.txt) into the dashboard so the listing matches the manifest.
 
 ## Name
 
